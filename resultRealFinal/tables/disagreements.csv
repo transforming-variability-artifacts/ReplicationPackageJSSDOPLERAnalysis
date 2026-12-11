@@ -1,0 +1,5 @@
+dataset,model,config,aspect,reference,other
+real,TestabilityAndMeasurementReadiness,SEAA_Z3,false-optional decisions,only reference: Aspects Runnable,only SEAA_Z3: 
+real,WikiMatrix,SEAA_Z3,false-optional decisions,only reference: Language* Storage*,only SEAA_Z3: 
+real,WikiMatrix,SEAA_Z3,dead values,only reference: Language=false License=NoLimit Storage=false Unicode=false,only SEAA_Z3: 
+real,WikiMatrix,SEAA_Z3,false-optional values,only reference: Language=true Storage=true Unicode=true,only SEAA_Z3: 

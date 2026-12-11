@@ -1,0 +1,6 @@
+config,reason,count,models
+SMT_CVC5,ClassCastException: class org.sosy_lab.java_smt.solvers.cvcN.CVCNFormula$CVCNStringFormula...,1,ServiceAndFunctionalScope
+SMT_Z3,ClassCastException: class org.sosy_lab.java_smt.solvers.zN.ZNFormula$ZNStringFormula canno...,1,ServiceAndFunctionalScope
+ILP_CBC,UnsupportedOperationException: Strings are not supported in ILP.,5,DeploymentAndConfiguration PizzaRunningExample ServiceAndFunctionalScope VacuumRobot2 WorkloadCharacterisation
+ILP_SCIP,UnsupportedOperationException: Strings are not supported in ILP.,5,DeploymentAndConfiguration PizzaRunningExample ServiceAndFunctionalScope VacuumRobot2 WorkloadCharacterisation
+CSP_CPSAT,UnsupportedOperationException: Not supported in the current CP-approach.,5,DeploymentAndConfiguration PizzaRunningExample ServiceAndFunctionalScope VacuumRobot2 WorkloadCharacterisation

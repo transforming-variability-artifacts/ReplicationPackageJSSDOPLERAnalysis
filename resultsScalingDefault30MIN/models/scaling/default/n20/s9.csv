@@ -1,0 +1,21 @@
+ID;Question;Type;Range;Cardinality;Constraint/Rule;Visible/relevant if
+D1;What is D1?;Double;0-61;;;true
+D2;What is D2?;Boolean;false | true;;"if ((D1 > 30)) {D9 = true;}";true
+D3;What is D3?;Boolean;false | true;;"if (!D2) {D16 = true;}";!D2
+D4;What is D4?;Enumeration;D4L1 | D4L2;1:1;"if ((D1 > 4)) {D4 = D4L2;}";(D1 > 19)
+D5;What is D5?;Enumeration;D5L1 | D5L2 | D5L3 | D5L4;1:1;"if ((D1 < 50)) {D5 = D5L4;}";!D2
+D6;What is D6?;Double;0-79;;"if (!D5.D5L2) {D17 = true;D8 = false;}";D5.D5L2
+D7;What is D7?;Boolean;false | true;;"if (D5.D5L2) {D7 = true;}";D5.D5L3
+D8;What is D8?;Boolean;false | true;;"if (D4.D4L1) {D8 = false;}";D4.D4L1
+D9;What is D9?;Boolean;false | true;;"if (!(D4.D4L1 && (D1 > 34))) {D9 = true;}";D8
+D10;What is D10?;Boolean;false | true;;"if ((D1 > 21)) {D20 = 36;}";D7
+D11;What is D11?;Double;0-65;;"if (!D5.D5L2) {D12 = D12L2;D11 = 31;}";D9
+D12;What is D12?;Enumeration;D12L1 | D12L2;1:1;"if (D5.D5L3) {disAllow(D12.D12L1);D15 = true;}";!D8
+D13;What is D13?;Boolean;false | true;;"if ((D2 || !D5.D5L1)) {D17 = true;}";(D1 < 30)
+D14;What is D14?;Boolean;false | true;;"if ((D1 < 3)) {D14 = true;}";((D11 > 52) && (D11 < 10))
+D15;What is D15?;Boolean;false | true;;"if (D12.D12L2) {D20 = 36;disAllow(D18.D18L2);}";(D6 < 51)
+D16;What is D16?;Boolean;false | true;;"if (D5.D5L3) {D16 = true;}";D4.D4L2
+D17;What is D17?;Boolean;false | true;;"if (D10) {D18 = D18L1;}";D7
+D18;What is D18?;Enumeration;D18L1 | D18L2 | D18L3 | D18L4;1:1;"if ((D1 < 37)) {D19 = true;}";D4.D4L2
+D19;What is D19?;Boolean;false | true;;"if (D17) {D19 = true;D20 = 36;}";!D13
+D20;What is D20?;Double;0-61;;"if (D5.D5L2) {D20 = 36;}";D5.D5L3

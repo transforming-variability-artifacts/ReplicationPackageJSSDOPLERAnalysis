@@ -1,0 +1,7 @@
+config,encoding,solver,accessed_through
+SMT_CVC5,SMT,cvc5 2026-04-08-ca862b4,JavaSMT 6.0.0
+SMT_Z3,SMT,Z3 4.16.0,JavaSMT 6.0.0
+ILP_CBC,ILP,CBC,OR-Tools 9.14.6206
+ILP_SCIP,ILP,SCIP,OR-Tools 9.14.6206
+CSP_CPSAT,CSP,CP-SAT,OR-Tools 9.14.6206
+SEAA_Z3,SMT with clones,Z3 version 5.4.1 - 64 bit,"SMT-LIB file, external process (OldSMTWithConstantMapping@aea5d97)"

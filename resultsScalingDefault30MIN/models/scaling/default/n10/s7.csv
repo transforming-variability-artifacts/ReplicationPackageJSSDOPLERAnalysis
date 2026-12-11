@@ -1,0 +1,11 @@
+ID;Question;Type;Range;Cardinality;Constraint/Rule;Visible/relevant if
+D1;What is D1?;Boolean;false | true;;;true
+D2;What is D2?;Boolean;false | true;;"if (D1) {D2 = true;}";true
+D3;What is D3?;Enumeration;D3L1 | D3L2;1:2;"if ((((D2 && D1) || !D2) || D2)) {D4 = D4L1;D3 = D3L1;}";true
+D4;What is D4?;Enumeration;D4L1 | D4L2;1:2;"if (((D3.D3L1 || D3.D3L2) || D3.D3L1)) {disAllow(D4.D4L2);}";!D3.D3L1
+D5;What is D5?;Enumeration;D5L1 | D5L2 | D5L3 | D5L4;1:2;"if (D4.D4L1) {D9 = true;}";!((D4.D4L2 && !D1) && !D1)
+D6;What is D6?;Boolean;false | true;;"if (D1) {D6 = true;}";true
+D7;What is D7?;Boolean;false | true;;"if (!D1) {D7 = true;}";D1
+D8;What is D8?;Boolean;false | true;;"if (!D4.D4L2) {D8 = true;D9 = true;}";D4.D4L1
+D9;What is D9?;Boolean;false | true;;"if (D5.D5L2) {D10 = D10L1;D9 = true;}";D5.D5L2
+D10;What is D10?;Enumeration;D10L1 | D10L2 | D10L3;1:1;"if (D4.D4L1) {disAllow(D10.D10L3);}";D3.D3L2

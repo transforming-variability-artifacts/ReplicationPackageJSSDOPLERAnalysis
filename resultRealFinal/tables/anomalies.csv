@@ -1,0 +1,7 @@
+models,config,analyzed,void,with_anomalies,dead_decisions,false_optional_decisions,dead_values,false_optional_values
+real,SMT_CVC5,61,0,61,3,1036,20,21
+real,SMT_Z3,61,0,61,3,1036,20,21
+real,ILP_CBC,57,0,57,2,1009,19,20
+real,ILP_SCIP,57,0,57,2,1009,19,20
+real,CSP_CPSAT,57,0,57,2,1009,19,20
+real,SEAA_Z3,58,0,57,3,319,7,9

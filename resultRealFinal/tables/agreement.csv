@@ -1,0 +1,6 @@
+models,config,sat_compared,sat_agree,anomalies_compared,anomalies_agree,numeric_values_differ
+real models,SMT_Z3,61,61,61,61,0
+real models,ILP_CBC,57,57,57,57,0
+real models,ILP_SCIP,57,57,57,57,0
+real models,CSP_CPSAT,57,57,57,57,0
+real models,SEAA_Z3,61,61,57,55,0

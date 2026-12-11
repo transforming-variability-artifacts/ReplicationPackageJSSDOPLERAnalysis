@@ -1,0 +1,11 @@
+ID;Question;Type;Range;Cardinality;Constraint/Rule;Visible/relevant if
+D1;What is D1?;Double;0-71;;;true
+D2;What is D2?;Boolean;false | true;;"if ((D1 < 7)) {D9 = 48;D6 = true;}";true
+D3;What is D3?;Boolean;false | true;;"if ((D1 < 50)) {D10 = true;}";D2
+D4;What is D4?;Double;0-72;;"if ((((D2 || D3) || (D1 > 62)) || D3)) {D4 = 62;}";D3
+D5;What is D5?;Boolean;false | true;;"if ((D1 > 29)) {D5 = true;}";D3
+D6;What is D6?;Boolean;false | true;;"if ((D1 < 40)) {D6 = true;D7 = 68;}";true
+D7;What is D7?;Double;0-88;;"if (!D2) {D7 = 68;}";true
+D8;What is D8?;Boolean;false | true;;"if (D2) {D10 = true;}";D5
+D9;What is D9?;Double;0-95;;"if ((((D2 && !D5) || D6) && (D1 > 62))) {D9 = 48;D10 = true;}";!(((D2 || (D7 > 60)) || (D1 < 6)) || (D1 < 67))
+D10;What is D10?;Boolean;false | true;;"if ((D4 < 5)) {D10 = true;}";true

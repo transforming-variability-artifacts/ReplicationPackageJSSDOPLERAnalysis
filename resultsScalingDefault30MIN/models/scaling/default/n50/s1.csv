@@ -1,0 +1,51 @@
+ID;Question;Type;Range;Cardinality;Constraint/Rule;Visible/relevant if
+D1;What is D1?;Double;0-71;;;true
+D2;What is D2?;Boolean;false | true;;"if ((D1 > 45)) {D3 = false;}";true
+D3;What is D3?;Boolean;false | true;;"if (D2) {D3 = false;D13 = true;}";true
+D4;What is D4?;Double;0-72;;"if (!((((D1 < 50) || D3) && (D1 > 3)) || (D1 < 1))) {D4 = 9;D33 = true;}";true
+D5;What is D5?;Boolean;false | true;;"if (D3) {D5 = true;D47 = D47L4;}";!D3
+D6;What is D6?;Boolean;false | true;;"if (D2) {D6 = true;}";true
+D7;What is D7?;Double;0-88;;"if ((D4 < 18)) {D11 = D11L2;D7 = 69;}";(D1 < 13)
+D8;What is D8?;Boolean;false | true;;"if ((((D7 > 21) && D6) && D6)) {disAllow(D47.D47L3);}";D3
+D9;What is D9?;Double;0-95;;"if (!D6) {D9 = 91;D48 = 5;}";true
+D10;What is D10?;Boolean;false | true;;"if (!(D5 || (D9 > 49))) {D10 = true;}";D6
+D11;What is D11?;Enumeration;D11L1 | D11L2 | D11L3;1:1;"if ((((D7 < 8) && (D4 < 56)) && (D4 < 56))) {disAllow(D11.D11L1);}";!D5
+D12;What is D12?;Boolean;false | true;;"if (D11.D11L1) {D12 = true;}";D3
+D13;What is D13?;Boolean;false | true;;"if (D11.D11L1) {disAllow(D45.D45L1);}";!D8
+D14;What is D14?;Boolean;false | true;;"if ((((!D8 || D11.D11L2) && D11.D11L3) || D11.D11L3)) {D22 = true;D14 = false;}";true
+D15;What is D15?;Boolean;false | true;;"if (D11.D11L1) {D21 = false;}";D2
+D16;What is D16?;Enumeration;D16L1 | D16L2 | D16L3 | D16L4;1:1;"if ((D4 < 68)) {disAllow(D16.D16L3);}";D8
+D17;What is D17?;Enumeration;D17L1 | D17L2;1:1;"if (D11.D11L1) {D17 = D17L1;D42 = false;}";!D10
+D18;What is D18?;Double;0-53;;"if (D11.D11L3) {D18 = 22;}";(D9 > 27)
+D19;What is D19?;Enumeration;D19L1 | D19L2 | D19L3;1:1;"if (D6) {disAllow(D19.D19L1);D28 = false;}";true
+D20;What is D20?;Boolean;false | true;;"if (!D3) {D20 = true;}";D17.D17L1
+D21;What is D21?;Boolean;false | true;;"if (!D19.D19L2) {D28 = false;D21 = false;}";(D1 > 46)
+D22;What is D22?;Boolean;false | true;;"if (!D16.D16L4) {D22 = true;}";true
+D23;What is D23?;Double;0-75;;"if (!D8) {D48 = 5;D30 = false;}";true
+D24;What is D24?;Boolean;false | true;;"if (!D11.D11L3) {D26 = true;}";D13
+D25;What is D25?;Double;0-55;;"if ((D19.D19L2 || (D4 > 22))) {D25 = 39;D26 = true;}";D22
+D26;What is D26?;Boolean;false | true;;"if (D22) {D27 = true;}";!D15
+D27;What is D27?;Boolean;false | true;;"if (((D19.D19L1 && D21) && D17.D17L2)) {D27 = true;}";!D15
+D28;What is D28?;Boolean;false | true;;"if (D16.D16L1) {D28 = false;}";D24
+D29;What is D29?;Double;0-62;;"if (D26) {D37 = 34;}";D19.D19L1
+D30;What is D30?;Boolean;false | true;;"if (D17.D17L1) {D33 = true;D30 = false;}";true
+D31;What is D31?;Boolean;false | true;;"if (!D16.D16L4) {D31 = true;D34 = 66;}";!D28
+D32;What is D32?;Boolean;false | true;;"if (((D30 || !D28) && D19.D19L1)) {D32 = false;}";!D19.D19L2
+D33;What is D33?;Boolean;false | true;;"if (!D28) {D33 = true;D50 = 74;}";(D25 > 46)
+D34;What is D34?;Double;0-84;;"if (D24) {D34 = 66;}";(D1 < 62)
+D35;What is D35?;Double;0-84;;"if (D11.D11L3) {D37 = 34;}";D19.D19L3
+D36;What is D36?;Boolean;false | true;;"if (D19.D19L3) {disAllow(D47.D47L2);D36 = true;}";D11.D11L3
+D37;What is D37?;Double;0-94;;"if ((D34 < 32)) {D50 = 74;D37 = 34;}";D16.D16L2
+D38;What is D38?;Enumeration;D38L1 | D38L2 | D38L3 | D38L4;1:1;"if (!(D11.D11L3 || !D31)) {D45 = D45L2;}";(D23 > 69)
+D39;What is D39?;Boolean;false | true;;"if ((D9 > 93)) {D43 = D43L2;D39 = true;}";D16.D16L4
+D40;What is D40?;Enumeration;D40L1 | D40L2 | D40L3 | D40L4;1:1;"if (D27) {disAllow(D40.D40L4);disAllow(D43.D43L4);}";D5
+D41;What is D41?;Boolean;false | true;;"if (D17.D17L2) {D41 = true;}";(D35 > 20)
+D42;What is D42?;Boolean;false | true;;"if (D19.D19L3) {D42 = false;}";D38.D38L1
+D43;What is D43?;Enumeration;D43L1 | D43L2 | D43L3 | D43L4;1:1;"if (D11.D11L3) {D46 = 28;}";D19.D19L3
+D44;What is D44?;Double;0-68;;"if ((((D17.D17L1 && D12) || D39) || D16.D16L2)) {D44 = 32;disAllow(D47.D47L1);}";!D19.D19L1
+D45;What is D45?;Enumeration;D45L1 | D45L2;1:1;"if (D19.D19L1) {D46 = 28;disAllow(D49.D49L2);}";true
+D46;What is D46?;Double;0-61;;"if (!D45.D45L1) {D46 = 28;}";!D45.D45L2
+D47;What is D47?;Enumeration;D47L1 | D47L2 | D47L3 | D47L4;1:2;"if ((D46 < 17)) {D50 = 74;}";true
+D48;What is D48?;Double;0-75;;"if (D33) {D48 = 5;}";D43.D43L1
+D49;What is D49?;Enumeration;D49L1 | D49L2;1:2;"if (!D27) {D49 = D49L1;}";(D34 > 83)
+D50;What is D50?;Double;0-92;;"if (D28) {D50 = 74;}";D11.D11L1

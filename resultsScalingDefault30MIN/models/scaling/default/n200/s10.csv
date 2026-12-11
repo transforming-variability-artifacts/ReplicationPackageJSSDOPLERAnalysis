@@ -1,0 +1,201 @@
+ID;Question;Type;Range;Cardinality;Constraint/Rule;Visible/relevant if
+D1;What is D1?;Boolean;false | true;;;true
+D2;What is D2?;Enumeration;D2L1 | D2L2 | D2L3 | D2L4;1:1;"if (D1) {D185 = true;D186 = false;}";D1
+D3;What is D3?;Boolean;false | true;;"if (!(((D1 && D2.D2L3) && D1) && D2.D2L1)) {D3 = true;}";(((!D2.D2L1 && D1) || D2.D2L2) || D2.D2L1)
+D4;What is D4?;Boolean;false | true;;"if (D2.D2L4) {D4 = false;D200 = 65;}";true
+D5;What is D5?;Boolean;false | true;;"if (!D2.D2L3) {D5 = true;D148 = true;}";true
+D6;What is D6?;Boolean;false | true;;"if (D2.D2L1) {D7 = true;}";D2.D2L4
+D7;What is D7?;Boolean;false | true;;"if (D2.D2L3) {D7 = true;D26 = true;}";D2.D2L3
+D8;What is D8?;Boolean;false | true;;"if (D2.D2L4) {D167 = true;D8 = true;}";true
+D9;What is D9?;Boolean;false | true;;"if (D2.D2L3) {D9 = true;}";true
+D10;What is D10?;Double;0-98;;"if (D1) {D128 = true;}";(((!D2.D2L1 || D9) || D2.D2L2) || D3)
+D11;What is D11?;Enumeration;D11L1 | D11L2 | D11L3 | D11L4;1:1;"if ((D10 > 57)) {disAllow(D11.D11L2);}";!D2.D2L2
+D12;What is D12?;Enumeration;D12L1 | D12L2 | D12L3 | D12L4;1:2;"if (D6) {D12 = D12L4;D89 = 15;}";(((D2.D2L2 && (D10 < 67)) || !D3) && (D10 > 77))
+D13;What is D13?;Boolean;false | true;;"if (D2.D2L3) {D13 = true;}";D2.D2L3
+D14;What is D14?;Enumeration;D14L1 | D14L2 | D14L3;1:3;"if ((D10 > 97)) {disAllow(D27.D27L2);D14 = D14L3;}";((((D10 > 85) || D2.D2L4) && (D10 > 10)) || D11.D11L3)
+D15;What is D15?;Boolean;false | true;;"if ((((D12.D12L3 || !D4) || D7) || D6)) {D15 = true;D144 = true;}";D12.D12L2
+D16;What is D16?;Boolean;false | true;;"if ((D10 < 18)) {D16 = false;D166 = 13;}";true
+D17;What is D17?;Boolean;false | true;;"if ((D10 < 2)) {D49 = true;D17 = true;}";D15
+D18;What is D18?;Double;0-60;;"if (D11.D11L2) {D92 = true;D18 = 53;}";D11.D11L3
+D19;What is D19?;Boolean;false | true;;"if (D6) {D19 = true;disAllow(D182.D182L1);}";D2.D2L2
+D20;What is D20?;Boolean;false | true;;"if (D2.D2L4) {D20 = true;D81 = 6;}";((!D14.D14L2 || !D19) || D5)
+D21;What is D21?;Enumeration;D21L1 | D21L2 | D21L3 | D21L4;1:1;"if ((D10 > 79)) {disAllow(D21.D21L2);}";(D18 > 55)
+D22;What is D22?;Boolean;false | true;;"if (!D14.D14L3) {D198 = true;D22 = true;}";D3
+D23;What is D23?;Boolean;false | true;;"if (D12.D12L1) {D23 = true;}";(D10 > 23)
+D24;What is D24?;Boolean;false | true;;"if (D2.D2L4) {D24 = false;D26 = true;}";!D2.D2L2
+D25;What is D25?;Enumeration;D25L1 | D25L2;1:1;"if ((D10 > 22)) {disAllow(D145.D145L2);}";D14.D14L2
+D26;What is D26?;Boolean;false | true;;"if (D14.D14L1) {D135 = true;}";D21.D21L1
+D27;What is D27?;Enumeration;D27L1 | D27L2 | D27L3 | D27L4;1:2;"if (D2.D2L4) {disAllow(D27.D27L3);}";D11.D11L1
+D28;What is D28?;Double;0-86;;"if (D14.D14L2) {D156 = true;D28 = 3;}";D17
+D29;What is D29?;Double;0-93;;"if (D7) {D198 = true;}";D2.D2L3
+D30;What is D30?;Boolean;false | true;;"if ((((!D21.D21L2 && D14.D14L2) && D11.D11L4) || D11.D11L4)) {D30 = true;D183 = D183L1;}";!D25.D25L1
+D31;What is D31?;Enumeration;D31L1 | D31L2 | D31L3;1:3;"if (!((D23 && D12.D12L3) && D27.D27L2)) {disAllow(D76.D76L2);}";(D29 > 45)
+D32;What is D32?;Enumeration;D32L1 | D32L2;1:1;"if (!D15) {D87 = 79;}";true
+D33;What is D33?;Enumeration;D33L1 | D33L2 | D33L3 | D33L4;1:1;"if ((D18 > 16)) {D114 = D114L1;D61 = true;}";true
+D34;What is D34?;Boolean;false | true;;"if (D17) {D117 = true;}";!(((D15 && D30) && D16) && D23)
+D35;What is D35?;Enumeration;D35L1 | D35L2 | D35L3;1:3;"if (D30) {disAllow(D35.D35L3);}";!D22
+D36;What is D36?;Boolean;false | true;;"if (!D8) {D36 = true;}";D22
+D37;What is D37?;Double;0-63;;"if ((D28 < 51)) {D37 = 60;}";(D10 < 61)
+D38;What is D38?;Boolean;false | true;;"if (D32.D32L2) {D140 = D140L1;D38 = true;}";D36
+D39;What is D39?;Boolean;false | true;;"if (!D19) {D39 = true;}";true
+D40;What is D40?;Enumeration;D40L1 | D40L2 | D40L3 | D40L4;1:1;"if (!D23) {disAllow(D40.D40L3);D191 = true;}";(D10 > 49)
+D41;What is D41?;Boolean;false | true;;"if (D9) {D182 = D182L3;D104 = D104L3;}";D34
+D42;What is D42?;Boolean;false | true;;"if (D14.D14L1) {D175 = D175L3;D58 = true;}";D14.D14L3
+D43;What is D43?;Boolean;false | true;;"if (D14.D14L1) {D138 = true;}";D16
+D44;What is D44?;Boolean;false | true;;"if (D25.D25L2) {D107 = D107L3;}";(D29 > 65)
+D45;What is D45?;Enumeration;D45L1 | D45L2 | D45L3 | D45L4;1:1;"if (D25.D25L1) {D45 = D45L4;}";(D10 < 80)
+D46;What is D46?;Boolean;false | true;;"if (!D34) {D46 = true;}";D45.D45L1
+D47;What is D47?;Enumeration;D47L1 | D47L2 | D47L3;1:1;"if (D45.D45L1) {D98 = 8;}";D32.D32L1
+D48;What is D48?;Enumeration;D48L1 | D48L2;1:1;"if ((((D27.D27L1 && (D28 < 8)) && D25.D25L2) || D46)) {disAllow(D106.D106L2);D48 = D48L2;}";true
+D49;What is D49?;Boolean;false | true;;"if (D31.D31L1) {D153 = false;}";D46
+D50;What is D50?;Enumeration;D50L1 | D50L2 | D50L3;1:1;"if (D38) {D50 = D50L3;}";!D43
+D51;What is D51?;Enumeration;D51L1 | D51L2;1:1;"if (((D40.D40L1 && (D37 > 36)) || (D18 < 2))) {D51 = D51L1;D88 = false;}";D50.D50L3
+D52;What is D52?;Double;0-97;;"if (!D9) {D191 = true;disAllow(D75.D75L2);}";!D27.D27L4
+D53;What is D53?;Boolean;false | true;;"if (D21.D21L2) {D118 = false;D53 = true;}";D40.D40L2
+D54;What is D54?;Boolean;false | true;;"if ((D37 < 38)) {D133 = true;D54 = false;}";true
+D55;What is D55?;Enumeration;D55L1 | D55L2 | D55L3;1:1;"if (D30) {D85 = 42;disAllow(D55.D55L3);}";D35.D35L1
+D56;What is D56?;Enumeration;D56L1 | D56L2 | D56L3;1:1;"if (D50.D50L3) {D56 = D56L1;D94 = true;}";D14.D14L1
+D57;What is D57?;Enumeration;D57L1 | D57L2 | D57L3 | D57L4;1:1;"if (D51.D51L2) {D91 = true;}";!D50.D50L1
+D58;What is D58?;Boolean;false | true;;"if (D56.D56L3) {D58 = true;}";((((D18 < 31) && D13) || (D29 > 41)) || !D35.D35L2)
+D59;What is D59?;Boolean;false | true;;"if (D51.D51L2) {D59 = true;disAllow(D82.D82L1);}";(D28 < 74)
+D60;What is D60?;Boolean;false | true;;"if (D42) {D60 = true;D200 = 65;}";(((!D47.D47L2 && (D18 > 24)) || D51.D51L2) || !D55.D55L1)
+D61;What is D61?;Boolean;false | true;;"if (D46) {D110 = 24;D61 = true;}";D58
+D62;What is D62?;Enumeration;D62L1 | D62L2 | D62L3 | D62L4;1:1;"if (D40.D40L3) {D93 = true;}";true
+D63;What is D63?;Enumeration;D63L1 | D63L2;1:1;"if (D45.D45L2) {disAllow(D63.D63L1);}";D53
+D64;What is D64?;Boolean;false | true;;"if ((((D10 > 27) && D25.D25L2) && D60)) {D64 = true;}";true
+D65;What is D65?;Boolean;false | true;;"if ((D38 || (D29 < 62))) {D65 = true;}";true
+D66;What is D66?;Double;0-82;;"if (D50.D50L3) {D66 = 81;D71 = true;}";D59
+D67;What is D67?;Double;0-60;;"if (D59) {D98 = 8;D67 = 20;}";(D66 > 64)
+D68;What is D68?;Boolean;false | true;;"if (D63.D63L1) {D150 = 42;}";!((D48.D48L2 && !D58) || (D29 < 43))
+D69;What is D69?;Boolean;false | true;;"if (D14.D14L3) {D69 = false;}";true
+D70;What is D70?;Enumeration;D70L1 | D70L2;1:1;"if (D56.D56L3) {disAllow(D70.D70L1);disAllow(D86.D86L1);}";!D43
+D71;What is D71?;Boolean;false | true;;"if (!D60) {D176 = D176L1;D71 = true;}";(D28 > 53)
+D72;What is D72?;Double;0-69;;"if (D69) {D72 = 61;D167 = true;}";true
+D73;What is D73?;Enumeration;D73L1 | D73L2 | D73L3;1:1;"if ((D18 < 23)) {D73 = D73L1;}";(D52 < 17)
+D74;What is D74?;Enumeration;D74L1 | D74L2 | D74L3;1:1;"if (D70.D70L2) {disAllow(D180.D180L3);}";D70.D70L2
+D75;What is D75?;Enumeration;D75L1 | D75L2;1:1;"if (((D10 > 18) || (D67 < 44))) {D180 = D180L2;}";!D68
+D76;What is D76?;Enumeration;D76L1 | D76L2;1:1;"if (D68) {D155 = true;}";((D62.D62L3 && D15) || !D55.D55L2)
+D77;What is D77?;Boolean;false | true;;"if (!(!D61 || (D29 > 43))) {D156 = true;D106 = D106L4;}";D74.D74L1
+D78;What is D78?;Double;0-74;;"if (D63.D63L1) {D78 = 36;disAllow(D146.D146L1);}";!D58
+D79;What is D79?;Double;0-58;;"if (D50.D50L1) {D79 = 22;}";(D66 > 25)
+D80;What is D80?;Boolean;false | true;;"if (D62.D62L3) {D80 = false;}";(D70.D70L1 || (D72 < 39))
+D81;What is D81?;Double;0-88;;"if ((D79 < 32)) {D156 = true;}";true
+D82;What is D82?;Enumeration;D82L1 | D82L2 | D82L3;1:1;"if (D63.D63L1) {D97 = 38;}";D65
+D83;What is D83?;Double;0-63;;"if (!D56.D56L3) {disAllow(D180.D180L1);}";D55.D55L1
+D84;What is D84?;Enumeration;D84L1 | D84L2 | D84L3;1:1;"if (!(((D77 && D3) || !D50.D50L2) && D73.D73L1)) {D84 = D84L1;}";D82.D82L3
+D85;What is D85?;Double;0-100;;"if (!D68) {D85 = 42;D123 = D123L3;}";D77
+D86;What is D86?;Enumeration;D86L1 | D86L2;1:1;"if (!D82.D82L2) {D86 = D86L2;}";D60
+D87;What is D87?;Double;0-80;;"if ((D78 > 30)) {D87 = 79;}";((D69 || D63.D63L1) && !D74.D74L2)
+D88;What is D88?;Boolean;false | true;;"if ((((D12.D12L1 && D64) && D53) && D1)) {D88 = false;}";(D28 < 33)
+D89;What is D89?;Double;0-85;;"if (D86.D86L2) {D89 = 15;}";(D67 < 29)
+D90;What is D90?;Boolean;false | true;;"if (((D85 > 10) || D84.D84L1)) {D90 = true;}";D44
+D91;What is D91?;Boolean;false | true;;"if ((((D65 && D90) && D65) && D64)) {D91 = true;}";!D82.D82L2
+D92;What is D92?;Boolean;false | true;;"if (D74.D74L1) {D101 = 43;D92 = true;}";!D88
+D93;What is D93?;Boolean;false | true;;"if (!((D87 < 75) || D68)) {D93 = true;D125 = 25;}";D12.D12L1
+D94;What is D94?;Boolean;false | true;;"if (D63.D63L1) {D94 = true;D164 = true;}";true
+D95;What is D95?;Double;0-74;;"if (D63.D63L2) {D95 = 13;D96 = true;}";D62.D62L2
+D96;What is D96?;Boolean;false | true;;"if (!(!D32.D32L1 || D75.D75L2)) {D96 = true;}";(D95 > 5)
+D97;What is D97?;Double;0-89;;"if (D63.D63L2) {D113 = true;}";D17
+D98;What is D98?;Double;0-59;;"if (D12.D12L3) {D98 = 8;D150 = 42;}";D70.D70L2
+D99;What is D99?;Boolean;false | true;;"if (D76.D76L2) {D179 = false;D148 = true;}";D75.D75L1
+D100;What is D100?;Double;0-91;;"if (!D63.D63L1) {D100 = 86;}";D56.D56L2
+D101;What is D101?;Double;0-68;;"if (D70.D70L1) {D110 = 24;D153 = false;}";!D74.D74L3
+D102;What is D102?;Boolean;false | true;;"if (D94) {D102 = true;}";!(((D94 && D1) || D54) || (D78 < 35))
+D103;What is D103?;Boolean;false | true;;"if (D51.D51L2) {D103 = true;D194 = true;}";D94
+D104;What is D104?;Enumeration;D104L1 | D104L2 | D104L3;1:1;"if (D82.D82L3) {disAllow(D104.D104L2);}";(D66 < 70)
+D105;What is D105?;Double;0-69;;"if (D92) {D105 = 13;}";D74.D74L3
+D106;What is D106?;Enumeration;D106L1 | D106L2 | D106L3 | D106L4;1:1;"if (((D77 && !D86.D86L1) && (D98 < 51))) {D158 = D158L2;}";D26
+D107;What is D107?;Enumeration;D107L1 | D107L2 | D107L3;1:1;"if (D92) {disAllow(D107.D107L1);}";true
+D108;What is D108?;Enumeration;D108L1 | D108L2;1:1;"if (!D74.D74L3) {disAllow(D108.D108L2);}";D94
+D109;What is D109?;Boolean;false | true;;"if (D107.D107L2) {D194 = true;}";!D75.D75L2
+D110;What is D110?;Double;0-54;;"if ((D87 < 60)) {D110 = 24;}";!D108.D108L1
+D111;What is D111?;Double;0-72;;"if ((D105 < 15)) {D174 = false;}";D107.D107L1
+D112;What is D112?;Boolean;false | true;;"if ((((D103 && D92) || (D98 > 34)) || D21.D21L2)) {D112 = true;D132 = true;}";D53
+D113;What is D113?;Boolean;false | true;;"if (D104.D104L2) {D113 = true;}";true
+D114;What is D114?;Enumeration;D114L1 | D114L2 | D114L3;1:1;"if (D76.D76L2) {disAllow(D189.D189L1);}";D86.D86L2
+D115;What is D115?;Boolean;false | true;;"if ((D83 < 32)) {D115 = true;}";D113
+D116;What is D116?;Boolean;false | true;;"if (D108.D108L1) {D116 = true;}";!(((D96 && (D28 < 18)) && (D105 < 3)) || D58)
+D117;What is D117?;Boolean;false | true;;"if ((D105 < 61)) {D117 = true;D119 = 32;}";D68
+D118;What is D118?;Boolean;false | true;;"if ((D95 < 12)) {D118 = false;D138 = true;}";D115
+D119;What is D119?;Double;0-98;;"if (!((D115 && D102) || (D89 > 67))) {D161 = true;D119 = 32;}";!D107.D107L2
+D120;What is D120?;Double;0-82;;"if ((((D76.D76L1 || !D106.D106L3) || D106.D106L1) && !D114.D114L3)) {D120 = 56;D126 = true;}";D62.D62L4
+D121;What is D121?;Boolean;false | true;;"if ((((D104.D104L1 || (D111 < 62)) || D7) || D108.D108L1)) {D121 = true;}";(D98 > 42)
+D122;What is D122?;Double;0-76;;"if (D75.D75L1) {disAllow(D169.D169L2);D122 = 69;}";D107.D107L2
+D123;What is D123?;Enumeration;D123L1 | D123L2 | D123L3;1:1;"if ((D98 > 28)) {disAllow(D123.D123L1);D163 = D163L1;}";D8
+D124;What is D124?;Double;0-55;;"if ((D76.D76L2 && D114.D114L2)) {D124 = 44;}";true
+D125;What is D125?;Double;0-97;;"if (D42) {D125 = 25;}";!((D35.D35L2 && D114.D114L3) && (D101 < 9))
+D126;What is D126?;Boolean;false | true;;"if (D14.D14L3) {D178 = D178L1;D154 = 73;}";true
+D127;What is D127?;Double;0-69;;"if (D84.D84L1) {D169 = D169L1;}";(D120 < 66)
+D128;What is D128?;Boolean;false | true;;"if (D82.D82L3) {D189 = D189L4;D128 = true;}";((D74.D74L2 || D109) || (D101 > 48))
+D129;What is D129?;Boolean;false | true;;"if (!D27.D27L4) {D129 = true;}";D118
+D130;What is D130?;Boolean;false | true;;"if ((D119 > 94)) {D130 = true;D168 = true;}";(D125 < 12)
+D131;What is D131?;Boolean;false | true;;"if (D130) {D200 = 65;D131 = true;}";D82.D82L3
+D132;What is D132?;Boolean;false | true;;"if (((D114.D114L2 && D114.D114L3) && D106.D106L2)) {disAllow(D158.D158L1);D166 = 13;}";true
+D133;What is D133?;Boolean;false | true;;"if (D33.D33L1) {D133 = true;D161 = true;}";D47.D47L2
+D134;What is D134?;Boolean;false | true;;"if (D86.D86L2) {D134 = true;D181 = 82;}";D14.D14L3
+D135;What is D135?;Boolean;false | true;;"if (D121) {D135 = true;disAllow(D142.D142L2);}";(D101 < 39)
+D136;What is D136?;Double;0-81;;"if (D121) {D143 = D143L3;}";true
+D137;What is D137?;Boolean;false | true;;"if (D129) {D137 = true;}";D75.D75L2
+D138;What is D138?;Boolean;false | true;;"if ((D72 > 36)) {D198 = true;D138 = true;}";true
+D139;What is D139?;Boolean;false | true;;"if (!D106.D106L2) {D164 = true;D139 = true;}";D86.D86L1
+D140;What is D140?;Enumeration;D140L1 | D140L2 | D140L3 | D140L4;1:1;"if (D48.D48L1) {D161 = true;}";true
+D141;What is D141?;Double;0-93;;"if (D140.D140L4) {D141 = 47;}";(D120 < 69)
+D142;What is D142?;Enumeration;D142L1 | D142L2;1:1;"if (((D67 < 40) && (D28 > 32))) {D184 = D184L1;D150 = 42;}";!D132
+D143;What is D143?;Enumeration;D143L1 | D143L2 | D143L3 | D143L4;1:2;"if (!D132) {D153 = false;disAllow(D143.D143L1);}";true
+D144;What is D144?;Boolean;false | true;;"if (D142.D142L2) {D144 = true;}";(D72 > 50)
+D145;What is D145?;Enumeration;D145L1 | D145L2;1:2;"if (D108.D108L2) {D145 = D145L1;}";D123.D123L1
+D146;What is D146?;Enumeration;D146L1 | D146L2 | D146L3 | D146L4;1:1;"if (D145.D145L1) {disAllow(D146.D146L4);disAllow(D163.D163L2);}";D144
+D147;What is D147?;Boolean;false | true;;"if (D133) {disAllow(D182.D182L2);D147 = true;}";D131
+D148;What is D148?;Boolean;false | true;;"if (D142.D142L2) {D148 = true;}";D145.D145L2
+D149;What is D149?;Enumeration;D149L1 | D149L2 | D149L3;1:1;"if ((D136 < 20)) {D181 = 82;}";(D124 < 28)
+D150;What is D150?;Double;0-91;;"if ((D120 < 60)) {D150 = 42;}";(D120 < 68)
+D151;What is D151?;Boolean;false | true;;"if (D140.D140L1) {D192 = true;}";!D55.D55L1
+D152;What is D152?;Double;0-84;;"if (D144) {disAllow(D177.D177L2);D152 = 25;}";D19
+D153;What is D153?;Boolean;false | true;;"if (D145.D145L1) {D180 = D180L2;}";D147
+D154;What is D154?;Double;0-77;;"if (!D123.D123L3) {D154 = 73;D198 = true;}";D149.D149L3
+D155;What is D155?;Boolean;false | true;;"if (D53) {D155 = true;D177 = D177L1;}";true
+D156;What is D156?;Boolean;false | true;;"if (D43) {D186 = false;D156 = true;}";D107.D107L1
+D157;What is D157?;Double;0-62;;"if (D151) {D199 = true;}";D148
+D158;What is D158?;Enumeration;D158L1 | D158L2;1:1;"if (D45.D45L4) {D158 = D158L2;disAllow(D183.D183L2);}";((D153 || !D140.D140L4) && D107.D107L3)
+D159;What is D159?;Boolean;false | true;;"if (D153) {D159 = true;D162 = true;}";!D137
+D160;What is D160?;Boolean;false | true;;"if (D60) {D160 = true;}";true
+D161;What is D161?;Boolean;false | true;;"if (D144) {D161 = true;D162 = true;}";D114.D114L1
+D162;What is D162?;Boolean;false | true;;"if (D156) {D162 = true;}";D156
+D163;What is D163?;Enumeration;D163L1 | D163L2 | D163L3;1:1;"if (D143.D143L4) {disAllow(D163.D163L3);disAllow(D183.D183L4);}";((((D120 < 15) && D108.D108L1) && D112) && (D98 < 5))
+D164;What is D164?;Boolean;false | true;;"if (!(D148 || !D149.D149L2)) {D180 = D180L2;D164 = true;}";(D154 > 16)
+D165;What is D165?;Double;0-75;;"if ((D124 > 15)) {D165 = 15;D174 = false;}";true
+D166;What is D166?;Double;0-91;;"if (D164) {D166 = 13;D180 = D180L2;}";(D127 < 22)
+D167;What is D167?;Boolean;false | true;;"if (D123.D123L3) {D167 = true;}";D149.D149L2
+D168;What is D168?;Boolean;false | true;;"if (D57.D57L4) {D180 = D180L2;D198 = true;}";true
+D169;What is D169?;Enumeration;D169L1 | D169L2;1:1;"if (!D164) {D169 = D169L1;}";((D140.D140L1 || D159) || D160)
+D170;What is D170?;Boolean;false | true;;"if (D123.D123L3) {D198 = true;disAllow(D176.D176L2);}";(D105 < 53)
+D171;What is D171?;Boolean;false | true;;"if (D140.D140L1) {D171 = true;D180 = D180L2;}";true
+D172;What is D172?;Enumeration;D172L1 | D172L2 | D172L3;1:1;"if (D140.D140L2) {D172 = D172L3;D194 = true;}";(D125 > 14)
+D173;What is D173?;Enumeration;D173L1 | D173L2 | D173L3;1:3;"if ((D136 > 14)) {D181 = 82;D173 = D173L3;}";!D11.D11L2
+D174;What is D174?;Boolean;false | true;;"if (!D167) {disAllow(D184.D184L2);}";D23
+D175;What is D175?;Enumeration;D175L1 | D175L2 | D175L3 | D175L4;1:1;"if (!D169.D169L1) {D196 = true;disAllow(D175.D175L1);}";true
+D176;What is D176?;Enumeration;D176L1 | D176L2;1:2;"if (D163.D163L2) {D176 = D176L1;D185 = true;}";!D172.D172L1
+D177;What is D177?;Enumeration;D177L1 | D177L2;1:1;"if (D163.D163L2) {D177 = D177L1;}";D32.D32L2
+D178;What is D178?;Enumeration;D178L1 | D178L2 | D178L3 | D178L4;1:1;"if (!D167) {disAllow(D178.D178L4);}";(D136 > 69)
+D179;What is D179?;Boolean;false | true;;"if (D159) {D179 = false;}";D145.D145L1
+D180;What is D180?;Enumeration;D180L1 | D180L2 | D180L3;1:1;"if (D149.D149L1) {D180 = D180L2;D196 = true;}";!D175.D175L3
+D181;What is D181?;Double;0-94;;"if (D176.D176L2) {D181 = 82;D193 = 31;}";(D150 < 51)
+D182;What is D182?;Enumeration;D182L1 | D182L2 | D182L3;1:1;"if (!D162) {D182 = D182L3;}";D161
+D183;What is D183?;Enumeration;D183L1 | D183L2 | D183L3 | D183L4;1:1;"if ((D166 < 84)) {D199 = true;}";D178.D178L1
+D184;What is D184?;Enumeration;D184L1 | D184L2 | D184L3;1:1;"if (D27.D27L2) {disAllow(D184.D184L3);D196 = true;}";D162
+D185;What is D185?;Boolean;false | true;;"if (!(D158.D158L2 && D178.D178L4)) {D185 = true;D186 = false;}";D160
+D186;What is D186?;Boolean;false | true;;"if (D174) {D186 = false;}";!D109
+D187;What is D187?;Double;0-61;;"if (D183.D183L1) {D187 = 60;D196 = true;}";D162
+D188;What is D188?;Boolean;false | true;;"if (!D167) {D188 = true;}";D180.D180L1
+D189;What is D189?;Enumeration;D189L1 | D189L2 | D189L3 | D189L4;1:1;"if (D167) {disAllow(D189.D189L2);D192 = true;}";(D187 < 41)
+D190;What is D190?;Enumeration;D190L1 | D190L2 | D190L3;1:3;"if ((((D180.D180L2 || (D154 > 56)) && D180.D180L2) && D170)) {D190 = D190L2;}";(((!D70.D70L2 && (D165 > 9)) || D149.D149L2) && D175.D175L4)
+D191;What is D191?;Boolean;false | true;;"if (D186) {D197 = true;D191 = true;}";!(((D186 || D184.D184L2) && D58) && D149.D149L1)
+D192;What is D192?;Boolean;false | true;;"if (D177.D177L2) {D199 = true;}";!D2.D2L3
+D193;What is D193?;Double;0-73;;"if ((D141 > 12)) {D197 = true;D193 = 31;}";true
+D194;What is D194?;Boolean;false | true;;"if ((D187 > 24)) {D198 = true;D199 = true;}";D171
+D195;What is D195?;Boolean;false | true;;"if (D171) {D200 = 65;}";!D180.D180L1
+D196;What is D196?;Boolean;false | true;;"if (!D183.D183L1) {D196 = true;}";D180.D180L2
+D197;What is D197?;Boolean;false | true;;"if (D158.D158L1) {D199 = true;}";true
+D198;What is D198?;Boolean;false | true;;"if ((D150 < 16)) {D198 = true;D199 = true;}";true
+D199;What is D199?;Boolean;false | true;;"if ((D165 > 61)) {D199 = true;D200 = 65;}";!D180.D180L2
+D200;What is D200?;Double;0-77;;"if (((D154 < 67) && D180.D180L3)) {D200 = 65;}";true

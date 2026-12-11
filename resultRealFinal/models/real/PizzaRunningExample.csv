@@ -1,0 +1,8 @@
+ID;Question;Type;Range;Cardinality;Constraint/Rule;Visible/relevant if
+Topping;Which toppings?;Enumeration;Salami | Ham | Mozzarella;1:3;if (Topping.Salami) {Stuffing = Garlic;};true
+Size;Which size?;Double;18-27;;"if (Size > 22) {Dough = Neapolitan;}if (Size < 20) {disAllow(Topping.Mozzarella);}";true
+Dough;Which dough?;Enumeration;Neapolitan | Sicilian;1:1;if (Dough.Sicilian) {CheesyCrust = true;};isTaken(Size)
+CheesyCrust;Cheesy crust?;Boolean;true | false;;if (CheesyCrust) {Size = 27;Stuffing = Cheese;};true
+Stuffing;Which stuffing?;Enumeration;Cheese | Garlic;1:2;;false
+PanType;Which pan?;Enumeration;Round | Square;1:1;;Dough.Sicilian
+BoxMessage;Box message?;String;;;;true

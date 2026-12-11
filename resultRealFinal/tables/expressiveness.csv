@@ -1,0 +1,7 @@
+config,models,encoded,rejected,timeout_or_crash,reasons
+SMT_CVC5,62,61,1,0,ClassCastException: class org.sosy_lab.java_smt.solvers.cvcN.CVCNFormula$CVCNStringFormula... (1)
+SMT_Z3,62,61,1,0,ClassCastException: class org.sosy_lab.java_smt.solvers.zN.ZNFormula$ZNStringFormula canno... (1)
+ILP_CBC,62,57,5,0,UnsupportedOperationException: Strings are not supported in ILP. (5)
+ILP_SCIP,62,57,5,0,UnsupportedOperationException: Strings are not supported in ILP. (5)
+CSP_CPSAT,62,57,5,0,UnsupportedOperationException: Not supported in the current CP-approach. (5)
+SEAA_Z3,62,62,0,0,
