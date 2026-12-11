@@ -1,0 +1,28 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796605610.359974 4175315 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796605694.923853 4175315 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796605704.894489 4175315 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796605705.275948 4175315 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796605707.851373 4175315 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796605759.244013 4175315 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  SIGSEGV (0xb) at pc=0x00007f6c00293c3f, pid=4175314, tid=4175315
+#
+# JRE version: OpenJDK Runtime Environment (21.0.10+7) (build 21.0.10+7-Ubuntu-124.04)
+# Java VM: OpenJDK 64-Bit Server VM (21.0.10+7-Ubuntu-124.04, mixed mode, sharing, tiered, compressed oops, compressed class ptrs, g1 gc, linux-amd64)
+# Problematic frame:
+# C  [libCbc.so.2+0xe0c3f]  CbcNode::chooseDynamicBranch(CbcModel*, CbcNode*, OsiSolverBranch*&, int)+0x188f
+#
+# Core dump will be written. Default location: Core dumps may be processed with "/usr/lib/systemd/systemd-coredump %P %u %g %s %t %c %h %d %F %I" (or dumping to /home/jovyan/work/JSSEval/dopler-eval-final-final/dist/resultsScalingStress30MIN/work/scaling_stress-test_n50_s8_ILP_CBC/core.4175314)
+#
+# An error report file with more information is saved as:
+# /home/jovyan/work/JSSEval/dopler-eval-final-final/dist/resultsScalingStress30MIN/work/scaling_stress-test_n50_s8_ILP_CBC/hs_err_pid4175314.log
+[834.076s][warning][os] Loading hsdis library failed
+#
+# If you would like to submit a bug report, please visit:
+#   https://bugs.launchpad.net/ubuntu/+source/openjdk-21
+# The crash happened outside the Java Virtual Machine in native code.
+# See problematic frame for where to report the bug.
+#

@@ -1,0 +1,8 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+E0000 00:00:1796595747.785920 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796595769.049706 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796596334.411888 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796596335.126594 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796596419.611889 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796596420.146373 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
+E0000 00:00:1796596663.024342 2753376 linear_solver.cc:2026] No solution exists. MPSolverInterface::result_status_ = MPSOLVER_INFEASIBLE
